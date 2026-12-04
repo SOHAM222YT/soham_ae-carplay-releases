@@ -83,14 +83,9 @@ Switch the electrics on and the screen starts with its own boot animation and so
 
 ## How it works
 
-```mermaid
-flowchart LR
-    G["Euro Truck Simulator 2<br>(Coaches DLC)"] -- "speed, lights, ignition" --> P["SOHAM_AE plugin<br>(in the game)"]
-    P <-- "the screen, and your taps" --> A["SohamCarPlay.exe<br>(on your PC)"]
-    P -- "draws it on" --> M["Mirror Monitor<br>on the dashboard"]
-```
+<p align="center"><img src="assets/how_it_works.png" width="900" alt="How it works: the game, the plugin, SohamCarPlay.exe and the monitor"></p>
 
-The app draws the CarPlay screen on your PC, with its own built-in browser for the music and video players. A small plugin inside the game puts every frame onto the Mirror Monitor and sends your taps back. The coach's navigation, reverse camera and mirror come straight from the game, so they always match what the coach itself shows.
+Think of it as two halves working together. **SohamCarPlay.exe** is the brain: it runs on your PC, builds the whole CarPlay screen and hosts the music and video players in a browser of its own. **The plugin** is the hands inside the game: it tells the app what your coach is doing, paints each new picture onto the Mirror Monitor, and passes your mouse taps back. Only the parts of the screen that change get sent, so it stays light on your PC. The navigation, reverse camera and mirror are never redrawn by us: they come straight from the coach itself.
 
 ## Coaches
 
