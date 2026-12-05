@@ -11,7 +11,7 @@ Right on your truck's own dashboard screen, or on a tablet with the live right m
 <a href="https://discord.com/invite/fSrxHrPA2n"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
 <a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/support%20on-ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a><br>
 <img src="https://img.shields.io/github/v/release/SOHAM222YT/soham_ae-carplay-releases?style=for-the-badge&label=app&color=555" alt="Latest app version">
-<img src="https://img.shields.io/badge/mod-v1.4-555?style=for-the-badge" alt="Mod v1.4">
+<img src="https://img.shields.io/badge/mod-v1.5-555?style=for-the-badge" alt="Mod v1.5">
 <img src="https://img.shields.io/badge/windows-10%20%7C%2011-555?style=for-the-badge" alt="Windows 10 and 11">
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=for-the-badge" alt="ETS2 1.62">
 
@@ -25,12 +25,20 @@ Right on your truck's own dashboard screen, or on a tablet with the live right m
 
 SOHAM_AE CarPlay brings a real, living car screen into Euro Truck Simulator 2. It works together with the free **Mirror Monitor + CarPlay Live** mod on the Steam Workshop. In a truck, CarPlay simply takes over the truck's **own centre screen**: no extra monitor needed. Prefer a big tablet? Fit one from the Upgrade shop and get CarPlay next to your live right mirror. You use it with your mouse while holding a key, just like reaching over to a real touch screen.
 
-## What's new in 0.8.7 (mod v1.4)
+## What's new
+
+* **0.8.12 / mod 1.5:** Prime Video plays on the truck screen, the tablet reminds you to open the app, and without the app it shows a QR code to this page
+* **0.8.11:** a **web browser** on the truck screen (TV channels, movies, any site), **live search**, and Right mirror On/Off in Settings
+* **0.8.10:** a big **Search** button on every streaming tab
+* **0.8.9:** coaches show CarPlay on their own screen automatically, like trucks
+* **0.8.8:** a brand new app window: Home, Music & video, Setup and Help
+
+### 0.8.7 (mod v1.4)
 
 * **Trucks are here:** 23 SCS trucks, from the new DAF, Volvo and Scania dashboards to the classic screens of older trucks like the Volvo FH 2012 and Actros 2014.
 * **CarPlay on your vehicle's own screen**, automatically. Older trucks get a big-text layout sized to their small screen.
 * **CarPlay Live tablets for trucks**, large and medium, on their own stand with the truck's live right mirror.
-* **Coaches** can use their own screen too, with the new **CarPlay Live - Built-in screen** part.
+* **Coaches** use their own screen too (automatic since 0.8.9).
 * A **Built-in screen CarPlay** switch in the app, if you'd rather keep the game's own display.
 
 ## Features
@@ -119,7 +127,7 @@ For the **MAN Lion's Coach**, **Scania Touring** and **Volvo 9700**, placed for 
 | Part | What it is | Needs the app? |
 |---|---|---|
 | **Mirror Monitor - CarPlay Live** | The full live screen with the right mirror: touch, music, videos, boot animation | Yes (without it, it looks like CarPlay Style) |
-| **CarPlay Live - Built-in screen** | CarPlay on the coach's own centre screen, no monitor | Yes |
+| CarPlay Live - Built-in screen | Optional since 0.8.9: coaches use their own screen by themselves | Yes |
 | CarPlay Style | CarPlay look with clock, app icons and speed | No |
 | CarPlay Style Large | A bigger CarPlay Style screen on a stand | No |
 | CarPlay Style Cover | CarPlay Style over the coach's centre screen | No |
@@ -156,6 +164,7 @@ Keep `SohamCarPlay.exe` running while you drive. Closing its window puts it in t
 * **Sidebar:** Maps opens the dashboard, then Music and the grid for Home. On the tablets, the small button above the grid hides or shows the mirror.
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder, and they show up in **Library**.
 * **This PC:** shows and controls what's playing on your computer, with the PC volume slider at the top.
+* **Browser:** the globe tab. Tap **Search or URL**, type a website or anything to search, Enter. Back takes you back.
 * **Spotify, Apple Music, YouTube, Netflix, Prime Video:** sign in once from the app window (**Music on the truck screen > Sign in**), then pick the app's icon on the Music screen. YouTube's full screen button fills the whole screen.
 * **Typing:** tap a search box and a blue bar appears. Your keyboard now types into the player and the truck ignores it. **Enter** searches, **Esc** goes back to driving.
 * **Settings:** touch key, km/h or mph, 12 or 24 hour clock, theme, boot sound and brightness.
