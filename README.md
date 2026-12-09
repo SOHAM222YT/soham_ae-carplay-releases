@@ -8,7 +8,7 @@
 Right on your truck's own dashboard screen, or on a tablet with the live right mirror. Your map, your music, YouTube, Netflix and Prime Video.
 
 <a href="https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest"><img src="https://img.shields.io/badge/download-for%20windows-2ea44f?style=for-the-badge" alt="Download for Windows"></a>
-<a href="https://discord.com/invite/fSrxHrPA2n"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
+<a href="https://discord.com/invite/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
 <a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/support%20on-ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a><br>
 <img src="https://img.shields.io/github/v/release/SOHAM222YT/soham_ae-carplay-releases?style=for-the-badge&label=app&color=555" alt="Latest app version">
 <img src="https://img.shields.io/badge/mod-v1.5-555?style=for-the-badge" alt="Mod v1.5">
@@ -184,7 +184,7 @@ SOHAM_AE CarPlay has no servers, no accounts of its own and no analytics. It doe
 
 Questions, bugs and ideas: come and talk on our Discord.
 
-<a href="https://discord.com/invite/fSrxHrPA2n"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
+<a href="https://discord.com/invite/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
 
 When something goes wrong, a screenshot plus `Documents\soham_carplay.log` (and `Documents\Euro Truck Simulator 2\game.log.txt` if the game crashes) helps a lot.
 
