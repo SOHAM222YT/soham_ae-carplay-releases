@@ -1,6 +1,6 @@
 [
-  { "group": "Where it started", "note": "Asked for a way to watch videos while driving coaches", "names": [["Harsh"], ["S20 Gaming Kim"]] },
-  { "group": "Team", "names": [["Richard", "staff"]] },
+  { "group": "Where it started", "note": "Asked for a way to watch videos while driving coaches", "names": [["Harsh"], ["S20 Gaming"]] },
   { "group": "Testers", "names": [["lostmynickname", "SnowyMoon + ReShade"], ["Xiaobing", "RTX 50 series"]] },
-  { "group": "Coffee supporters", "names": [], "empty": "Be the first ☕" }
+  { "group": "Coffee supporters", "names": [], "empty": "Be the first ☕" },
+  { "group": "And you", "note": "To every driver who made CarPlay part of their cab: thank you for riding along. You turned a little mod for a few friends into something thousands of truckers use. 🚚❤️", "names": [], "empty": "" }
 ]
