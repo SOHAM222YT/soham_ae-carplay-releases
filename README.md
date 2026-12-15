@@ -9,6 +9,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 
 <a href="https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest"><img src="https://img.shields.io/badge/download-for%20windows-0a5fc0?style=for-the-badge" alt="Download for Windows"></a>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505"><img src="https://img.shields.io/badge/steam-workshop-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop"></a>
+<a href="https://sohamae.in/mods/ets2/mirror-monitor-carplay"><img src="https://img.shields.io/badge/visit-website-0f766e?style=for-the-badge" alt="Website"></a>
 <a href="https://discord.gg/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a><br>
 <a href="https://www.patreon.com/17300427/join"><img src="https://img.shields.io/badge/join%20on-patreon-333333?style=for-the-badge&logo=patreon&logoColor=white" alt="Join on Patreon"></a>
 <a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/join%20on-ko--fi-333333?style=for-the-badge&logo=kofi&logoColor=white" alt="Join on Ko-fi"></a><br>
@@ -98,7 +99,7 @@ Wear and damage for every part of your truck and trailer. If you park by sound, 
 
 ### Players and traffic
 
-See players around you and busy roads on your route on **TruckersMP** and **HaulMP**, and your friends in **Convoy**. Off until you switch it on. *(Sample drivers shown.)*
+See players around you and busy roads on your route on **TruckersMP** and **HaulMP**. They don't need the app. Off until you switch it on. *(Sample drivers shown.)*
 </td>
 <td width="50%" valign="top">
 <img src="assets/readme/mirror_screen.jpg" alt="CarPlay with the live right mirror">
@@ -125,6 +126,12 @@ Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 </td>
 </tr>
 </table>
+
+### Drive with friends
+
+<p align="center"><img src="assets/readme/friends.jpg" width="760" alt="Convoy friends on the map as a truck, an arrow or a dot"></p>
+
+See your **SCS Convoy** friends on the map as a truck, an arrow or a dot, in six colours. They need the free app too. Use **Auto** in the PC app, or share a Convoy code. *(Sample drivers shown.)*
 
 ### CarPlay Beam
 
