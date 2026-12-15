@@ -128,7 +128,7 @@ Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 
 ### CarPlay Beam
 
-<p align="center"><img src="assets/readme/beam.jpg" width="760" alt="CarPlay Beam on a tablet"></p>
+<p align="center"><img src="assets/readme/home.jpg" width="760" alt="CarPlay home screen with the map, nearby stops and music"></p>
 
 Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both ways, and there's no app to install. In the PC app, switch on **Phone or iPad** on the Home page and scan the QR code. Beam is part of the [membership](#membership), with a free week to try it.
 
