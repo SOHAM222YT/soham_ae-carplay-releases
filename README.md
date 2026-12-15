@@ -25,7 +25,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 
 SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on the **centre screen your truck or coach already has**, or on a bigger tablet with your **live right mirror** next to it. You touch it with your mouse, just like a real one.
 
-It needs two free things: this app, and the [Mirror Monitor + CarPlay Live](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505) mod from the Steam Workshop.
+**This app is all you need.** It installs everything by itself, including the Mirror Monitor mod. The mod is also on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
 ## What's new in 0.8.23
 
@@ -141,12 +141,12 @@ Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both 
 
 ## Install
 
-1. **Subscribe** to [Mirror Monitor + CarPlay Live](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505) on the Steam Workshop.
-2. **Download** `SohamCarPlay.exe` from the [latest release](https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest).
-3. Close the game, run the app and press **Install** on the Setup page.
-4. Press **Start ETS2**. If the game asks about **Advanced SDK features**, press OK.
-5. In the Mod Manager, turn on **Mirror Monitor + CarPlay Live**.
-6. Switch the electrics on. CarPlay appears on your vehicle's own screen.
+1. **Download** `SohamCarPlay.exe` from the [latest release](https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest).
+2. Close the game, run the app and press **Install** on the Setup page. It finds ETS2 and adds the plugin and the mod for you.
+3. Press **Start ETS2**. If the game asks about **Advanced SDK features**, press OK.
+4. Switch the electrics on. CarPlay appears on your vehicle's own screen.
+
+You don't need to turn anything on in the Mod Manager.
 
 Keep the app running while you drive. Closing its window puts it in the system tray.
 
@@ -192,11 +192,19 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
 * **Multiplayer:** open **Convoy** in the PC app. **Auto** switches on what fits your session. For friends, share a Convoy code. Players never show in single player.
-* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. With mod 1.7 or newer, the right F2 mirror stays off your screen.
+* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The right F2 mirror stays off your screen, so only the monitor shows it.
 
 ## Membership
 
 **The CarPlay screen, map, music and radio are free for everyone, and they stay free.** For the best, pre-release experience, join us on [Patreon](https://www.patreon.com/17300427/join) or [Ko-fi](https://ko-fi.com/techwalatalks).
+
+<p align="center"><img src="assets/readme/membership.jpg" width="820" alt="Membership: Supporter and Super supporter perks, with early access to beta versions"></p>
+
+<p align="center">
+<a href="https://www.patreon.com/17300427/join"><img src="assets/patreon_button.png" width="220" alt="Join on Patreon"></a>
+&nbsp;
+<a href="https://ko-fi.com/techwalatalks"><img src="assets/kofi_button.png" width="220" alt="Buy me a coffee on Ko-fi"></a>
+</p>
 
 | | Free | Supporter | Super supporter |
 |---|:---:|:---:|:---:|
