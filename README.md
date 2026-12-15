@@ -18,7 +18,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
 <img src="https://img.shields.io/badge/DirectX-11-555?style=flat-square" alt="DirectX 11">
 
-[What's new](#whats-new-in-0823) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0824) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
@@ -28,9 +28,16 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.23
+## What's new in 0.8.24
 
-* **Our own 3D map** with turn-by-turn directions, ferry ports and train terminals. It downloads by itself (about 42 MB)
+* **Nordic Horizons and Iceland are on the map:** 56 new cities, from Trondheim to Honningsvåg and from Reykjavík to Höfn. The map downloads by itself (about 51 MB)
+* **Roundabouts fixed in every country.** The route now goes round the side you really drive on
+* **Smarter traffic on your route.** One parked truck no longer makes it red
+* **Convoy auto-join is off until you switch it on.** Auto now only shows TruckersMP and HaulMP players and shares nothing about you
+
+### New since 0.8.23
+
+* **Our own 3D map** with turn-by-turn directions, ferry ports and train terminals
 * **Trip Calculator:** job, fuel, breaks, damage and pay in one app
 * **Other players on the map:** TruckersMP, HaulMP and Convoy, with traffic on your route
 * **A home screen you can rearrange**
@@ -38,7 +45,7 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 * **Radio redone**, and a clock that follows the game's local time
 * **A new PC app** that looks like the screen in your truck
 
-> **Updating?** Close the game and press **Setup › Reinstall** once. The Trip Calculator needs the new plugin.
+> **Updating from 0.8.22 or older?** Close the game and press **Setup › Reinstall** once. The Trip Calculator needs the new plugin.
 
 **Coming soon:** ProMods map and DirectX 12 support.
 
@@ -99,7 +106,7 @@ Wear and damage for every part of your truck and trailer. If you park by sound, 
 
 ### Players and traffic
 
-See players around you and busy roads on your route on **TruckersMP** and **HaulMP**. They don't need the app. Off until you switch it on. *(Sample drivers shown.)*
+See players around you and busy roads on your route on **TruckersMP** and **HaulMP**. They don't need the app. It's on by default, and you can switch it off on the Convoy page. *(Sample drivers shown.)*
 </td>
 <td width="50%" valign="top">
 <img src="assets/readme/mirror_screen.jpg" alt="CarPlay with the live right mirror">
@@ -131,7 +138,7 @@ Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 
 <p align="center"><img src="assets/readme/friends.jpg" width="760" alt="Convoy friends on the map as a truck, an arrow or a dot"></p>
 
-See your **SCS Convoy** friends on the map as a truck, an arrow or a dot, in six colours. They need the free app too. Use **Auto** in the PC app, or share a Convoy code. *(Sample drivers shown.)*
+See your **SCS Convoy** friends on the map as a truck, an arrow or a dot, in six colours. They need the free app too. On the Convoy page in the PC app, share a Convoy code or switch on **Auto-join nearby drivers**. *(Sample drivers shown.)*
 
 ### CarPlay Beam
 
@@ -202,7 +209,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 * **Music and video apps:** sign in once in the PC app under **Music & video**. Some services need a paid plan.
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
-* **Multiplayer:** open **Convoy** in the PC app. **Auto** switches on what fits your session. For friends, share a Convoy code; they need the app too. TruckersMP and HaulMP players show up without it. Players never show in single player.
+* **Multiplayer:** open **Convoy** in the PC app. **Auto** shows TruckersMP and HaulMP players by itself. For friends, share a Convoy code or switch on **Auto-join nearby drivers**; they need the app too. TruckersMP and HaulMP players show up without the app. Players never show in single player.
 * **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The right F2 mirror stays off your screen, so only the monitor shows it.
 
 ## Membership
@@ -235,7 +242,7 @@ You don't need an account with us, and we don't sell your data. Your sign-ins to
 
 Some features do send data:
 
-* **Convoy** shares the name you typed and your truck's position in the game with your convoy. With auto-join, that means nearby players in the same session.
+* **Convoy** shares the name you typed and your truck's position in the game with your convoy. If you switch on auto-join, that means nearby players in the same session.
 * **The free trial** uses a one-way code made from your PC, so it can only be used once.
 * **Multiplayer maps, radio, updates and the apps you open** contact those services.
 
