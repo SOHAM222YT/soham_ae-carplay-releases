@@ -25,7 +25,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 
 SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on the **centre screen your truck or coach already has**, or on a bigger tablet with your **live right mirror** next to it. You touch it with your mouse, just like a real one.
 
-**This app is all you need.** It installs everything by itself, including the Mirror Monitor mod. The mod is also on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
+**This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
 ## What's new in 0.8.23
 
