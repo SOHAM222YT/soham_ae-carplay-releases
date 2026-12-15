@@ -148,8 +148,12 @@ Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both 
 
 ## Install
 
+<p align="center"><img src="assets/readme/which_file.png" width="820" alt="Which file to download: SohamCarPlay.exe. Skip map.pak and the source code"></p>
+
+<p align="center"><img src="assets/readme/install_steps.png" width="820" alt="Four steps: open the app, press Install, press Start ETS2, switch the electrics on"></p>
+
 1. **Download** `SohamCarPlay.exe` from the [latest release](https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest).
-2. Close the game, run the app and press **Install** on the Setup page. It finds ETS2 and adds the plugin and the mod for you.
+2. Close the game, run the app and accept the privacy policy and terms. Then press **Install** on the Setup page. It finds ETS2 and adds the plugin and the mod for you.
 3. Press **Start ETS2**. If the game asks about **Advanced SDK features**, press OK.
 4. Switch the electrics on. CarPlay appears on your vehicle's own screen.
 
