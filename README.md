@@ -135,7 +135,7 @@ Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both 
 ### And more
 
 * **Boots up with the ignition,** with its own animation and sound
-* **Works in Convoy.** Other drivers don't need the app or the mod
+* **Works in SCS Convoy.** You can drive with people who don't have the app or the mod. To see each other on the CarPlay map, you both need the app
 * **App Store** on the truck screen to add more music and video apps
 * **Updates itself.** One press when a new version is out
 
@@ -191,7 +191,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 * **Music and video apps:** sign in once in the PC app under **Music & video**. Some services need a paid plan.
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
-* **Multiplayer:** open **Convoy** in the PC app. **Auto** switches on what fits your session. For friends, share a Convoy code. Players never show in single player.
+* **Multiplayer:** open **Convoy** in the PC app. **Auto** switches on what fits your session. For friends, share a Convoy code; they need the app too. TruckersMP and HaulMP players show up without it. Players never show in single player.
 * **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The right F2 mirror stays off your screen, so only the monitor shows it.
 
 ## Membership
