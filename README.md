@@ -1,202 +1,237 @@
 <div align="center">
 
-<img src="assets/logo.png" width="120" alt="SOHAM_AE CarPlay">
+<img src="assets/logo.png" width="110" alt="SOHAM_AE CarPlay logo">
 
 # SOHAM_AE CarPlay
 
-**A live CarPlay-style screen for Euro Truck Simulator 2, in your truck or coach.**<br>
-Right on your truck's own dashboard screen, or on a tablet with the live right mirror. Your map, your music, YouTube, Netflix and Prime Video.
+**Your cab's screen, finally alive.**<br>
+Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 
-<a href="https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest"><img src="https://img.shields.io/badge/download-for%20windows-2ea44f?style=for-the-badge" alt="Download for Windows"></a>
-<a href="https://discord.com/invite/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
-<a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/support%20on-ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a><br>
-<img src="https://img.shields.io/github/v/release/SOHAM222YT/soham_ae-carplay-releases?style=for-the-badge&label=app&color=555" alt="Latest app version">
-<img src="https://img.shields.io/badge/mod-v1.5-555?style=for-the-badge" alt="Mod v1.5">
-<img src="https://img.shields.io/badge/windows-10%20%7C%2011-555?style=for-the-badge" alt="Windows 10 and 11">
-<img src="https://img.shields.io/badge/ETS2-1.62-555?style=for-the-badge" alt="ETS2 1.62">
+<a href="https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest"><img src="https://img.shields.io/badge/download-for%20windows-0a5fc0?style=for-the-badge" alt="Download for Windows"></a>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505"><img src="https://img.shields.io/badge/steam-workshop-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop"></a>
+<a href="https://discord.gg/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a><br>
+<a href="https://www.patreon.com/17300427/join"><img src="https://img.shields.io/badge/join%20on-patreon-333333?style=for-the-badge&logo=patreon&logoColor=white" alt="Join on Patreon"></a>
+<a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/join%20on-ko--fi-333333?style=for-the-badge&logo=kofi&logoColor=white" alt="Join on Ko-fi"></a><br>
+<img src="https://img.shields.io/github/v/release/SOHAM222YT/soham_ae-carplay-releases?style=flat-square&label=app&color=555" alt="Latest app version">
+<img src="https://img.shields.io/badge/windows-10%20%7C%2011-555?style=flat-square" alt="Windows 10 and 11">
+<img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
+<img src="https://img.shields.io/badge/DirectX-11-555?style=flat-square" alt="DirectX 11">
 
-[Features](#features) · [Vehicles](#vehicles) · [How it works](#how-it-works) · [Install](#install) · [Using it](#using-it) · [Privacy](#privacy) · [Help](#help-and-support)
+[What's new](#whats-new-in-0823) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
-<br>
-
-<img src="assets/screens/banner.jpg" width="820" alt="CarPlay Live in the cab">
+<img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
 </div>
 
-SOHAM_AE CarPlay brings a real, living car screen into Euro Truck Simulator 2. It works together with the free **Mirror Monitor + CarPlay Live** mod on the Steam Workshop. In a truck, CarPlay simply takes over the truck's **own centre screen**: no extra monitor needed. Prefer a big tablet? Fit one from the Upgrade shop and get CarPlay next to your live right mirror. You use it with your mouse while holding a key, just like reaching over to a real touch screen.
+SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on the **centre screen your truck or coach already has**, or on a bigger tablet with your **live right mirror** next to it. You touch it with your mouse, just like a real one.
 
-## What's new
+It needs two free things: this app, and the [Mirror Monitor + CarPlay Live](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505) mod from the Steam Workshop.
 
-* **0.8.12 / mod 1.5:** Prime Video plays on the truck screen, the tablet reminds you to open the app, and without the app it shows a QR code to this page
-* **0.8.11:** a **web browser** on the truck screen (TV channels, movies, any site), **live search**, and Right mirror On/Off in Settings
-* **0.8.10:** a big **Search** button on every streaming tab
-* **0.8.9:** coaches show CarPlay on their own screen automatically, like trucks
-* **0.8.8:** a brand new app window: Home, Music & video, Setup and Help
+## What's new in 0.8.23
 
-### 0.8.7 (mod v1.4)
+* **Our own 3D map** with turn-by-turn directions, ferry ports and train terminals. It downloads by itself (about 42 MB)
+* **Trip Calculator:** job, fuel, breaks, damage and pay in one app
+* **Other players on the map:** TruckersMP, HaulMP and Convoy, with traffic on your route
+* **A home screen you can rearrange**
+* **CarPlay Beam:** CarPlay on your phone or iPad
+* **Radio redone**, and a clock that follows the game's local time
+* **A new PC app** that looks like the screen in your truck
 
-* **Trucks are here:** 23 SCS trucks, from the new DAF, Volvo and Scania dashboards to the classic screens of older trucks like the Volvo FH 2012 and Actros 2014.
-* **CarPlay on your vehicle's own screen**, automatically. Older trucks get a big-text layout sized to their small screen.
-* **CarPlay Live tablets for trucks**, large and medium, on their own stand with the truck's live right mirror.
-* **Coaches** use their own screen too (automatic since 0.8.9).
-* A **Built-in screen CarPlay** switch in the app, if you'd rather keep the game's own display.
+> **Updating?** Close the game and press **Setup › Reinstall** once. The Trip Calculator needs the new plugin.
+
+**Coming soon:** ProMods map and DirectX 12 support.
 
 ## Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/screens/01_live_dashboard.jpg" alt="Live dashboard">
+<img src="assets/readme/navigation_turn.jpg" alt="Turn-by-turn navigation on the 3D map">
 
-### Your live map, CarPlay style
+### Always know the next turn
 
-The game's own navigation with your speed, the speed limit, your route and what's playing, all in one dashboard. On the tablets the right-side mirror sits next to it, and when you reverse, the map turns into the rear camera by itself.
+Turn-by-turn directions on our own 3D map, with real road shapes, roundabouts, speed limit, arrival time and distance. It follows your job's route by itself. Flat or 3D with one tap.
 </td>
 <td width="50%" valign="top">
-<img src="assets/screens/02_music.jpg" alt="Music">
+<img src="assets/readme/where_to.jpg" alt="Where to: fuel, parking, service, dealers, companies and cities">
 
-### Music and videos on the truck screen
+### Where to?
 
-Play your own songs, control whatever is playing on your PC, or open **Spotify, Apple Music, YouTube, Netflix and Prime Video** right on the dashboard. Videos play on the screen too, at about 30 frames a second.
+Find fuel, parking, service, dealers, companies and cities. Pick a stop during a job and your job route comes back after it.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<img src="assets/screens/03_touch_in_cab.jpg" alt="Touch in the cab">
+<td width="50%" valign="top">
+<img src="assets/readme/now_playing.jpg" alt="Now Playing screen">
 
-### Touch it from the driver's seat
+### Your music, in the cab
 
-Hold **Left Alt** and use your mouse: tap, drag to scroll, swipe through lists. Tap a search box and type with your own keyboard. **Enter** searches, **Esc** takes you back to driving.
+**Spotify, Apple Music, YouTube, Netflix, Prime Video**, a browser and your own songs. Control the song and the volume from the truck screen.
 </td>
-<td valign="top">
-<img src="assets/screens/04_wide.jpg" alt="Wide screen">
+<td width="50%" valign="top">
+<img src="assets/readme/radio.jpg" alt="Radio with stations and Game Radio">
 
-### Hide the mirror, go wide
+### Radio
 
-On the tablets, one tap on the sidebar hides the mirror and every screen stretches across the whole monitor: the map, music, home and settings.
+Internet stations with search and favourites, plus **Game Radio** for the songs in your ETS2 music folder.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<img src="assets/screens/05_themes.jpg" alt="Light and dark">
+<td width="50%" valign="top">
+<img src="assets/readme/trip_summary.jpg" alt="Trip Calculator summary">
 
-### Light and dark
+### Your job, at a glance
 
-Auto mode turns the screen dark at night or when you switch your headlights on, like a real car's light sensor. Or pick light or dark yourself.
+The Trip Calculator shows your deadline, fuel, cargo, next break and delivery pay.
 </td>
-<td valign="top">
-<img src="assets/screens/06_boot.jpg" alt="Boot animation">
+<td width="50%" valign="top">
+<img src="assets/readme/trip_truck.jpg" alt="Trip Calculator truck condition">
 
-### Boots up with the ignition
+### Know your truck's condition
 
-Switch the electrics on and the screen starts with its own boot animation and sound.
+Wear and damage for every part of your truck and trailer. If you park by sound, this screen will know.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/readme/mp_traffic_sample.jpg" alt="Busy route shown in red on the map">
+
+### Players and traffic
+
+See players around you and busy roads on your route on **TruckersMP** and **HaulMP**, and your friends in **Convoy**. Off until you switch it on. *(Sample drivers shown.)*
+</td>
+<td width="50%" valign="top">
+<img src="assets/readme/mirror_screen.jpg" alt="CarPlay with the live right mirror">
+
+### Your mirror, beside the map
+
+Fit a Mirror Monitor and keep your live right mirror next to CarPlay. One tap hides it and CarPlay uses the whole screen.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/readme/widgets_edit.jpg" alt="Home screen cards being edited">
+
+### A home screen you can rearrange
+
+Hold a card until it wiggles, then move, swap or remove it. Add trip, speed, clock or Convoy.
+</td>
+<td width="50%" valign="top">
+<img src="assets/readme/apps_light.jpg" alt="Apps in the light theme">
+
+### Light by day, dark by night
+
+Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 </td>
 </tr>
 </table>
 
-**Works in Convoy.** The app only runs on your own PC. Other drivers in your convoy don't need anything installed.
+### CarPlay Beam
 
-**Keeps itself up to date.** When a new version is out, the app shows a green **Update** button. One press and it's done.
+<p align="center"><img src="assets/readme/beam.jpg" width="760" alt="CarPlay Beam on a tablet"></p>
 
-## Vehicles
+Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both ways, and there's no app to install. In the PC app, switch on **Phone or iPad** on the Home page and scan the QR code. Beam is part of the [membership](#membership), with a free week to try it.
 
-### Trucks: CarPlay on your own screen
+### And more
 
-With the app running, CarPlay shows on the truck's built-in centre screen **by itself**. The rear camera still comes up when you reverse.
-
-* **New dashboards:** DAF 2021 (XF/XG/XG+), DAF XD, DAF XF Electric, Iveco S-Way, MAN TGX 2020, Renault T 2024, Scania 2025, Volvo FH 2021, Volvo FH 2024
-* **Classic screens** (a big-text layout fitted to each cab's screen): Volvo FH 2012 and FH16 Classic, Scania R, R 2009, Streamline and S/R 2016, Scania S BEV, MAN TGX and TGX Euro 6, DAF XF 105 and XF Euro 6, Mercedes Actros 2014 and more
-
-Rather keep the game's own display? Switch off **Built-in screen CarPlay** in the app.
-
-### Trucks: CarPlay Live tablets
-
-For a bigger screen, fit a tablet from the Upgrade shop under **Interior > Accessories > Dashboard Sets**. It stands on its own base and shows CarPlay next to your truck's live right mirror.
-
-| Part | What it is |
-|---|---|
-| **Mirror Monitor - CarPlay Live** | A large tablet on its own stand |
-| **Mirror Monitor - CarPlay Live Medium** | A medium one, nice for stacking with other accessories |
-
-Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG+ 2021 · Iveco S-Way · MAN TGX, TGX Euro 6, TGX 2020 · Mercedes Actros (MP3), Actros 2014 · Renault Magnum, Premium, T · Scania R, R 2009, S, S BEV, Streamline · Volvo FH 2012, FH 2021, FH 2024, FH16 Classic.
-
-### Coaches (Coaches DLC)
-
-For the **MAN Lion's Coach**, **Scania Touring** and **Volvo 9700**, placed for each one from its own cabin so it never covers the built-in screens or the AC vents. All in **Interior > Accessories > Dashboard Sets**:
-
-| Part | What it is | Needs the app? |
-|---|---|---|
-| **Mirror Monitor - CarPlay Live** | The full live screen with the right mirror: touch, music, videos, boot animation | Yes (without it, it looks like CarPlay Style) |
-| CarPlay Live - Built-in screen | Optional since 0.8.9: coaches use their own screen by themselves | Yes |
-| CarPlay Style | CarPlay look with clock, app icons and speed | No |
-| CarPlay Style Large | A bigger CarPlay Style screen on a stand | No |
-| CarPlay Style Cover | CarPlay Style over the coach's centre screen | No |
-| Mirror Monitor | The coach's map and right mirror on a tablet on a stand | No |
-| Mirror Monitor Large | A bigger tablet on a stand | No |
-| Mirror Monitor Cover | Fitted flat over the centre screen | No |
-
-## How it works
-
-<p align="center"><img src="assets/how_it_works.png" width="900" alt="How it works: the game, the plugin, SohamCarPlay.exe and the screen"></p>
-
-Think of it as two halves working together. **SohamCarPlay.exe** is the brain: it runs on your PC, builds the whole CarPlay screen and hosts the music and video players in a browser of its own. **The plugin** is the hands inside the game: it tells the app what your vehicle is doing, paints each new picture onto the truck's own screen or the tablet, and passes your mouse taps back. Only the parts of the screen that change get sent, so it stays light on your PC. The navigation, reverse camera and mirror are never redrawn by us: they come straight from the game.
+* **Boots up with the ignition,** with its own animation and sound
+* **Works in Convoy.** Other drivers don't need the app or the mod
+* **App Store** on the truck screen to add more music and video apps
+* **Updates itself.** One press when a new version is out
 
 ## Install
 
 1. **Subscribe** to [Mirror Monitor + CarPlay Live](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505) on the Steam Workshop.
 2. **Download** `SohamCarPlay.exe` from the [latest release](https://github.com/SOHAM222YT/soham_ae-carplay-releases/releases/latest).
-3. Close the game, run `SohamCarPlay.exe` and press **Install**. It finds ETS2 through Steam, sees your Workshop subscription and only adds the small game plugin.
-4. Press **Start ETS2**. When the game asks about **Advanced SDK features**, press OK.
+3. Close the game, run the app and press **Install** on the Setup page.
+4. Press **Start ETS2**. If the game asks about **Advanced SDK features**, press OK.
 5. In the Mod Manager, turn on **Mirror Monitor + CarPlay Live**.
-6. **Trucks:** switch the electrics on and CarPlay appears on your screen. **Coaches** (or for a bigger screen in a truck): fit a **CarPlay Live** part from the Upgrade shop.
+6. Switch the electrics on. CarPlay appears on your vehicle's own screen.
 
-Keep `SohamCarPlay.exe` running while you drive. Closing its window puts it in the system tray, where it keeps working and uses almost no CPU.
+Keep the app running while you drive. Closing its window puts it in the system tray.
 
-**Windows says "Windows protected your PC"?** The app isn't code-signed yet. Click **More info** and then **Run anyway**.
+**"Windows protected your PC"?** The app isn't code-signed yet. Check that you downloaded it from this page, then click **More info** and **Run anyway**.
 
-**Requirements:** Windows 10 or 11 (64-bit), Euro Truck Simulator 2 version 1.62 with the DirectX 11 renderer (the default), and Microsoft Edge WebView2 (part of Windows 11; on Windows 10 the app tells you if it's missing). The Coaches DLC only for the coaches.
+| You need | |
+|---|---|
+| Windows | 10 or 11, 64-bit |
+| Game | Euro Truck Simulator 2, version 1.62, with DirectX 11 (the default) |
+| Microsoft Edge WebView2 | Part of Windows 11. On Windows 10, the app tells you if it's missing |
+| Coaches DLC | Only for the coaches |
 
-**Two version numbers?** The mod (v1.4) lives on the Steam Workshop and updates through Steam. The app (v0.8.7) lives here and updates itself. Two different things, both up to date.
+## Vehicles
+
+### CarPlay on the vehicle's own screen
+
+It appears by itself, and the rear camera still comes up when you reverse.
+
+* **New dashboards:** DAF 2021 (XF/XG/XG+), DAF XD, DAF XF Electric, Iveco S-Way, MAN TGX 2020, Renault T 2024, Scania 2025, Volvo FH 2021, Volvo FH 2024
+* **Classic screens:** Volvo FH 2012 and FH16 Classic, Scania R, R 2009, Streamline and S/R 2016, Scania S BEV, MAN TGX and TGX Euro 6, DAF XF 105 and XF Euro 6, Mercedes Actros 2014 and more
+* **Coaches:** MAN Lion's Coach, Scania Touring, Volvo 9700
+
+Prefer the game's own display? Switch off **Built-in screen CarPlay** in the app.
+
+### A bigger screen with the mirror
+
+Find these in the Upgrade shop under **Interior > Accessories > Dashboard Sets**.
+
+| Part | For | Needs the app? |
+|---|---|---|
+| **Mirror Monitor - CarPlay Live** | Trucks and coaches | Yes |
+| **Mirror Monitor - CarPlay Live Medium** | Trucks | Yes |
+| Mirror Monitor, Large, Cover | Coaches | No |
+| CarPlay Style, Style Large, Style Cover | Coaches | No |
+
+Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG+ 2021 · Iveco S-Way · MAN TGX, TGX Euro 6, TGX 2020 · Mercedes Actros (MP3), Actros 2014 · Renault Magnum, Premium, T · Scania R, R 2009, S, S BEV, Streamline · Volvo FH 2012, FH 2021, FH 2024, FH16 Classic.
 
 ## Using it
 
-* **Touch:** hold **Left Alt** and move the mouse. A cursor appears on the screen and the camera stops. Click to tap, use the wheel or drag to scroll. Let go of Alt to look around again. The key can be changed in Settings.
-* **Sidebar:** Maps opens the dashboard, then Music and the grid for Home. On the tablets, the small button above the grid hides or shows the mirror.
-* **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder, and they show up in **Library**.
-* **This PC:** shows and controls what's playing on your computer, with the PC volume slider at the top.
-* **Browser:** the globe tab. Tap **Search or URL**, type a website or anything to search, Enter. Back takes you back.
-* **Spotify, Apple Music, YouTube, Netflix, Prime Video:** sign in once from the app window (**Music on the truck screen > Sign in**), then pick the app's icon on the Music screen. YouTube's full screen button fills the whole screen.
-* **Typing:** tap a search box and a blue bar appears. Your keyboard now types into the player and the truck ignores it. **Enter** searches, **Esc** goes back to driving.
-* **Settings:** touch key, km/h or mph, 12 or 24 hour clock, theme, boot sound and brightness.
-* **Built-in screen CarPlay** (in the app window): on by default. Switch it off to keep the game's own display on your vehicle's screen.
+* **Touch:** hold **Left Alt** and use your mouse. Click to tap, drag or use the wheel to scroll. Let go to look around again. You can change the key in Settings.
+* **Type:** tap a search box and use your keyboard. **Enter** searches, **Esc** takes you back to driving.
+* **Music and video apps:** sign in once in the PC app under **Music & video**. Some services need a paid plan.
+* **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
+* **Home screen:** hold a card to change it.
+* **Multiplayer:** open **Convoy** in the PC app. **Auto** switches on what fits your session. For friends, share a Convoy code. Players never show in single player.
+* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. With mod 1.7 or newer, the right F2 mirror stays off your screen.
 
-Music, videos and the boot sound play through your PC speakers. When you switch the ignition off, the music pauses with it.
+## Membership
+
+**The CarPlay screen, map, music and radio are free for everyone, and they stay free.** For the best, pre-release experience, join us on [Patreon](https://www.patreon.com/17300427/join) or [Ko-fi](https://ko-fi.com/techwalatalks).
+
+| | Free | Supporter | Super supporter |
+|---|:---:|:---:|:---:|
+| CarPlay, map, music and radio | ✓ | ✓ | ✓ |
+| CarPlay Beam on your phone or iPad | 7-day trial | ✓ | ✓ |
+| Pop-out window on your PC | 7-day trial | ✓ | ✓ |
+| Supporter badge and Discord role | | ✓ | ✓ |
+| **Early access to beta versions** | | | ✓ |
+| Future theme and wallpaper packs | | | ✓ |
+| Your name in the Hall of thanks | | | ✓ |
+
+The free trial needs no card. Switch on Beam or the pop-out window and press **Start my free week**.
 
 ## Privacy
 
-SOHAM_AE CarPlay has no servers, no accounts of its own and no analytics. It doesn't collect or send anything about you.
+You don't need an account with us, and we don't sell your data. Your sign-ins to Spotify, YouTube and the other services stay on your PC.
 
-* You sign in to Spotify, Apple Music, YouTube, Netflix and Prime Video on their own pages, inside the app's own browser profile on your PC, just like in a normal browser. The app keeps no account data of its own, and **Sign out** removes it.
-* The app talks only to the services you open, to GitHub to look for updates, and to Steam's public Workshop page data to show how many drivers use the mod.
-* While you type a search, the app reads your keyboard only to type into the player. Nothing is saved.
+Some features do send data:
 
-## Help and support
+* **Convoy** shares the name you typed and your truck's position in the game with your convoy. With auto-join, that means nearby players in the same session.
+* **The free trial** uses a one-way code made from your PC, so it can only be used once.
+* **Multiplayer maps, radio, updates and the apps you open** contact those services.
 
-Questions, bugs and ideas: come and talk on our Discord.
+Read the full [Privacy Policy](https://sohamae.in/privacy) and [Terms and Conditions](https://sohamae.in/terms).
 
-<a href="https://discord.com/invite/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
+## Help
 
-When something goes wrong, a screenshot plus `Documents\soham_carplay.log` (and `Documents\Euro Truck Simulator 2\game.log.txt` if the game crashes) helps a lot.
+Questions, bugs and ideas: [join our Discord](https://discord.gg/WWtyPbRDRX). For a bug, send a screenshot and your log. In the PC app, open **Help › Open log folder** to find it. If the game crashed, add `Documents\Euro Truck Simulator 2\game.log.txt`.
 
-SOHAM_AE CarPlay and all my mods are free. If they make your drives better, you can buy me a coffee:
-
-<a href="https://ko-fi.com/techwalatalks"><img src="assets/kofi_button.png" width="200" alt="Support me on Ko-fi"></a>
+Enjoying it? [Rate the mod on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505). It helps other drivers find it.
 
 ## Credits
 
-Made by **SOHAM_AE MODS**, with special thanks to **Harsh** and **S20 Sarr**, and to the **2,100+ drivers** on the Steam Workshop who made this grow.
-Built from scratch: our own 3D models, artwork and code.
+Made by **SOHAM_AE MODS**, with special thanks to **Harsh** and **S20 Sarr**, our testers, and the **7,000+ drivers** on the Steam Workshop.
 
-This repository only holds the downloads. Please don't re-upload the files anywhere else: share this page instead.
+This repository only holds the downloads. Please share this page instead of re-uploading the files.
 
-<sub>SOHAM_AE CarPlay is an independent project, not affiliated with or endorsed by Apple, SCS Software, Spotify, Google, Netflix, Amazon or the truck and coach makers. CarPlay, Apple Music, Spotify, YouTube, Netflix, Prime Video and the vehicle makers' names are trademarks of their owners, used only to name what the app works with. The CarPlay-style screen and icons are original artwork. The screenshots use made-up songs.</sub>
+<sub>SOHAM_AE CarPlay is an independent project. It is not affiliated with or endorsed by Apple, SCS Software, TruckersMP, HaulMP, ProMods, the music and video services or the vehicle makers. All names and logos belong to their owners and only show what the app works with. This is for a game: never use it to navigate a real vehicle.</sub>
