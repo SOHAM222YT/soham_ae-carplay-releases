@@ -18,7 +18,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
 <img src="https://img.shields.io/badge/DirectX-11-555?style=flat-square" alt="DirectX 11">
 
-[What's new](#whats-new-in-0824) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0825) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
@@ -28,12 +28,19 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.24
+## What's new in 0.8.25
+
+* **Rear camera on the monitor:** reverse a MAN, Scania or Volvo coach and CarPlay shows its rear camera, then goes back to what you had open
+* **The game's right F2 mirror, if you want it:** switch on **Game's right mirror** on the app's Home page and restart the game
+* **TV+:** the Turkish TV service is in the CarPlay App Store. You need your own TV+ account
+* **Hidden mirror fixes:** it should no longer show faintly through CarPlay
+* **Actros MP3, Renault Magnum and Premium** always use our map, because the game gives them no GPS screen
+
+### New in 0.8.24
 
 * **Nordic Horizons and Iceland are on the map:** 56 new cities, from Trondheim to Honningsvåg and from Reykjavík to Höfn. The map downloads by itself (about 51 MB)
 * **Roundabouts fixed in every country.** The route now goes round the side you really drive on
-* **Smarter traffic on your route.** One parked truck no longer makes it red
-* **Convoy auto-join is off until you switch it on.** Auto now only shows TruckersMP and HaulMP players and shares nothing about you
+* **Smarter traffic on your route,** and Convoy auto-join is off until you switch it on
 
 ### New since 0.8.23
 
@@ -45,7 +52,7 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 * **Radio redone**, and a clock that follows the game's local time
 * **A new PC app** that looks like the screen in your truck
 
-> **Updating from 0.8.22 or older?** Close the game and press **Setup › Reinstall** once. The Trip Calculator needs the new plugin.
+> **Updating?** Close the game and press **Setup › Reinstall** once. The rear camera and the F2 mirror switch need the new plugin.
 
 **Coming soon:** ProMods map and DirectX 12 support.
 
@@ -181,7 +188,7 @@ Keep the app running while you drive. Closing its window puts it in the system t
 
 ### CarPlay on the vehicle's own screen
 
-It appears by itself, and the rear camera still comes up when you reverse.
+It appears by itself. In the coaches, the rear camera still comes up when you reverse.
 
 * **New dashboards:** DAF 2021 (XF/XG/XG+), DAF XD, DAF XF Electric, Iveco S-Way, MAN TGX 2020, Renault T 2024, Scania 2025, Volvo FH 2021, Volvo FH 2024
 * **Classic screens:** Volvo FH 2012 and FH16 Classic, Scania R, R 2009, Streamline and S/R 2016, Scania S BEV, MAN TGX and TGX Euro 6, DAF XF 105 and XF Euro 6, Mercedes Actros 2014 and more
@@ -210,7 +217,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
 * **Multiplayer:** open **Convoy** in the PC app. **Auto** shows TruckersMP and HaulMP players by itself. For friends, share a Convoy code or switch on **Auto-join nearby drivers**; they need the app too. TruckersMP and HaulMP players show up without the app. Players never show in single player.
-* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The right F2 mirror stays off your screen, so only the monitor shows it.
+* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The game's right F2 mirror is hidden, so you don't see it twice. To bring it back, switch on **Game's right mirror** in the app and restart the game.
 
 ## Membership
 
