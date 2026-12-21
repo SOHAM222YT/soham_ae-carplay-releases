@@ -16,9 +16,9 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/github/v/release/SOHAM222YT/soham_ae-carplay-releases?style=flat-square&label=app&color=555" alt="Latest app version">
 <img src="https://img.shields.io/badge/windows-10%20%7C%2011-555?style=flat-square" alt="Windows 10 and 11">
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
-<img src="https://img.shields.io/badge/DirectX-11-555?style=flat-square" alt="DirectX 11">
+<img src="https://img.shields.io/badge/DirectX-11%20%7C%2012%20beta-555?style=flat-square" alt="DirectX 11, DirectX 12 in beta">
 
-[What's new](#whats-new-in-0825) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0826) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
@@ -28,7 +28,17 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.25
+## What's new in 0.8.26
+
+* **DirectX 12 (beta):** CarPlay now also works when ETS2 runs in DirectX 12. It's still in beta, so DirectX 11 stays the best choice. To try it, add `-rdevice dx12` to the game's Launch options in Steam
+* **Where to?** Search, choose a spot on the map, and pick from up to two routes, with ferries and trains when there's sea in the way
+* **Reverse camera for trucks,** also behind your trailer (DirectX 11, not in TruckersMP)
+* **Right mirror on the truck's own screen,** and a blind spot warning on vehicles that have the lights
+* **New Settings** with driver profiles, and **11 languages**
+* **Trip Calculator for coaches,** your own side buttons, and tablets without a mirror
+* **A cleaner map** with thousands more buildings and better turn directions
+
+### New in 0.8.25
 
 * **Rear camera on the monitor:** reverse a MAN, Scania or Volvo coach and CarPlay shows its rear camera, then goes back to what you had open
 * **The game's right F2 mirror, if you want it:** switch on **Game's right mirror** on the app's Home page and restart the game
@@ -52,9 +62,9 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 * **Radio redone**, and a clock that follows the game's local time
 * **A new PC app** that looks like the screen in your truck
 
-> **Updating?** Close the game and press **Setup › Reinstall** once. The rear camera and the F2 mirror switch need the new plugin.
+> **Updating?** Close the game and press **Setup › Reinstall** once. The reverse camera and the DirectX 12 support need the new plugin.
 
-**Coming soon:** ProMods map and DirectX 12 support.
+**Coming soon:** ProMods map.
 
 ## Features
 
@@ -180,7 +190,7 @@ Keep the app running while you drive. Closing its window puts it in the system t
 | You need | |
 |---|---|
 | Windows | 10 or 11, 64-bit |
-| Game | Euro Truck Simulator 2, version 1.62, with DirectX 11 (the default) |
+| Game | Euro Truck Simulator 2, version 1.62, with DirectX 11 (the default). DirectX 12 works too, in beta |
 | Microsoft Edge WebView2 | Part of Windows 11. On Windows 10, the app tells you if it's missing |
 | Coaches DLC | Only for the coaches |
 
