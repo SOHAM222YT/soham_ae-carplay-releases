@@ -28,7 +28,16 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.26
+## What's new in 0.8.27
+
+* **Fixed: a black or frozen screen in most languages.** CarPlay got stuck translating "Radio" into "Radio". Forever. It has now been told that once is enough. Sorry!
+* **Fixed: the blind spot warning beeped at everyone who drove past,** even while you were parked. Friendly, but no. It now beeps only when you signal towards a vehicle, and Home has a switch to turn it off
+* **Fixed: the CarPlay clock was an hour ahead** of the game
+* **New language: Turkish,** and directions now come in your language too
+
+> **Updating?** Close the game and press **Setup › Reinstall** once. The calmer beep needs the new plugin.
+
+### New in 0.8.26
 
 * **DirectX 12 (beta):** CarPlay now also works when ETS2 runs in DirectX 12. It's still in beta, so DirectX 11 stays the best choice. To try it, add `-rdevice dx12` to the game's Launch options in Steam
 * **Where to?** Search, choose a spot on the map, and pick from up to two routes, with ferries and trains when there's sea in the way
