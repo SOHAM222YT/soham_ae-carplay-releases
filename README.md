@@ -180,6 +180,18 @@ Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 </tr>
 </table>
 
+### See what's behind you
+
+<p align="center"><img src="assets/readme/reverse_camera.jpg" width="760" alt="Reverse camera in a truck, without a trailer and with one"></p>
+
+Put it in reverse and the camera opens by itself. With a trailer, it looks out from the back of the trailer. In trucks it needs DirectX 11, and it doesn't work in TruckersMP.
+
+### Speaks 12 languages
+
+<p align="center"><img src="assets/readme/languages.jpg" width="760" alt="Hello in English, German, Spanish, French, Italian, Portuguese, Turkish, Russian, Hindi, Bangla, Chinese and Japanese"></p>
+
+Menus and directions in English, German, Spanish, French, Italian, Portuguese, Turkish, Russian, Hindi, Bangla, Chinese and Japanese. More languages are on the way.
+
 ### Drive with friends
 
 <p align="center"><img src="assets/readme/friends.jpg" width="760" alt="Convoy friends on the map as a truck, an arrow or a dot"></p>
@@ -198,6 +210,12 @@ Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both 
 * **Works in SCS Convoy.** You can drive with people who don't have the app or the mod. To see each other on the CarPlay map, you both need the app
 * **App Store** on the truck screen to add more music and video apps
 * **Updates itself.** One press when a new version is out
+
+### How it works
+
+<p align="center"><img src="assets/readme/how_it_works.jpg" width="760" alt="How it works: the game, the plugin, the app and your dash"></p>
+
+The plugin reads your speed, route and lights from the game. The app draws CarPlay on your own PC, and the plugin puts it on your dash.
 
 ## Install
 
