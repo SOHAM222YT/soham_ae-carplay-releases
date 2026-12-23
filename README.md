@@ -28,14 +28,23 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.27
+## What's new in 0.8.28
+
+* **The holiday look** for Christmas and New Year in the PC app. It ends by itself after 2 January, or switch it off in Setup
+* **Reverse camera in the Mercedes Actros MP3**
+* **Fixed: routes over the sea** go to the port, across, and on from the other side. Cities that said "No route found" work too
+* **Fixed: the volume bar** really changes the sound in YouTube and Spotify
+* **Fixed: tabs that ignored your taps** with the mirror open, flicker, missing roads and menus still in English
+* **For supporters:** map markers, trip cards, theme packs and a welcome screen
+
+> **Updating?** Close the game and press **Setup › Reinstall** once. The camera and mirror fixes need the new plugin.
+
+### New in 0.8.27
 
 * **Fixed: a black or frozen screen in most languages.** CarPlay got stuck translating "Radio" into "Radio". Forever. It has now been told that once is enough. Sorry!
 * **Fixed: the blind spot warning beeped at everyone who drove past,** even while you were parked. Friendly, but no. It now beeps only when you signal towards a vehicle, and Home has a switch to turn it off
 * **Fixed: the CarPlay clock was an hour ahead** of the game
 * **New language: Turkish,** and directions now come in your language too
-
-> **Updating?** Close the game and press **Setup › Reinstall** once. The calmer beep needs the new plugin.
 
 ### New in 0.8.26
 
