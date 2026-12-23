@@ -18,7 +18,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
 <img src="https://img.shields.io/badge/DirectX-11%20%7C%2012%20beta-555?style=flat-square" alt="DirectX 11, DirectX 12 in beta">
 
-[What's new](#whats-new-in-0826) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0829) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
@@ -28,7 +28,18 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.28
+## What's new in 0.8.29
+
+* **Mirror size.** Make the mirror bigger or smaller in **Settings › Display**. The reverse camera follows it, and new drivers choose it in the first setup
+* **Ad blocker** for YouTube and the browser. It starts off: turn it on in the PC app under **Music & video**. An ad can still slip through
+* **Fixed: pop-ups and the welcome screen** no longer clash with the mirror
+* **Fixed: light strips** in the bar on the left while the map moves
+* **Fixed: CarPlay Beam** said "Too many wrong PINs" when the PC had been on for weeks
+* **For supporters:** a thank-you card and a short tour of what you unlocked
+
+> **Updating?** From 0.8.28 there is nothing to do. From an older version, close the game and press **Setup › Reinstall** once.
+
+### New in 0.8.28
 
 * **The holiday look** for Christmas and New Year in the PC app. It ends by itself after 2 January, or switch it off in Setup
 * **Reverse camera in the Mercedes Actros MP3**
@@ -280,6 +291,8 @@ Some features do send data:
 * **Convoy** shares the name you typed and your truck's position in the game with your convoy. If you switch on auto-join, that means nearby players in the same session.
 * **The free trial** uses a one-way code made from your PC, so it can only be used once.
 * **Multiplayer maps, radio, updates and the apps you open** contact those services.
+
+The app includes the ad blocker [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home/tree/2026.1204.2038) by Raymond Hill and contributors, unchanged, under the [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html). It is off until you turn it on in **Music & video**.
 
 Read the full [Privacy Policy](https://sohamae.in/privacy) and [Terms and Conditions](https://sohamae.in/terms).
 
