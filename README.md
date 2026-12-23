@@ -288,11 +288,13 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 <a href="https://ko-fi.com/techwalatalks"><img src="assets/kofi_button.png" width="220" alt="Buy me a coffee on Ko-fi"></a>
 </p>
 
-| | Free | Supporter | Super supporter |
+| | Free | Supporter<br>$3 / month | Super supporter<br>$5 / month |
 |---|:---:|:---:|:---:|
 | CarPlay, map, music and radio | ✓ | ✓ | ✓ |
 | CarPlay Beam on your phone or tablet | 7-day trial | ✓ | ✓ |
 | Pop-out window on your PC | 7-day trial | ✓ | ✓ |
+| Map markers: 6 shapes in 7 colours | 7-day trial | ✓ | ✓ |
+| Trip cards to share | 7-day trial | ✓ | ✓ |
 | Supporter badge and Discord role | | ✓ | ✓ |
 | **Early access to beta versions** | | | ✓ |
 | Future theme and wallpaper packs | | | ✓ |
