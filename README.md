@@ -87,7 +87,7 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 * **Trip Calculator:** job, fuel, breaks, damage and pay in one app
 * **Other players on the map:** TruckersMP, HaulMP and Convoy, with traffic on your route
 * **A home screen you can rearrange**
-* **CarPlay Beam:** CarPlay on your phone or iPad
+* **CarPlay Beam:** CarPlay on your phone or tablet
 * **Radio redone**, and a clock that follows the game's local time
 * **A new PC app** that looks like the screen in your truck
 
@@ -202,7 +202,7 @@ See your **SCS Convoy** friends on the map as a truck, an arrow or a dot, in six
 
 <p align="center"><img src="assets/readme/home.jpg" width="760" alt="CarPlay home screen with the map, nearby stops and music"></p>
 
-Open your truck's screen on a phone or iPad on the same Wi-Fi. Touch works both ways, and there's no app to install. In the PC app, switch on **Phone or iPad** on the Home page and scan the QR code. Beam is part of the [membership](#membership), with a free week to try it.
+Open your truck's screen on any phone or tablet on your local network. Touch works both ways, and there's no app to install. In the PC app, switch on **Phone or iPad** on the Home page and scan the QR code. Beam is part of the [membership](#membership), with a free week to try it.
 
 ### And more
 
@@ -291,7 +291,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 | | Free | Supporter | Super supporter |
 |---|:---:|:---:|:---:|
 | CarPlay, map, music and radio | ✓ | ✓ | ✓ |
-| CarPlay Beam on your phone or iPad | 7-day trial | ✓ | ✓ |
+| CarPlay Beam on your phone or tablet | 7-day trial | ✓ | ✓ |
 | Pop-out window on your PC | 7-day trial | ✓ | ✓ |
 | Supporter badge and Discord role | | ✓ | ✓ |
 | **Early access to beta versions** | | | ✓ |
