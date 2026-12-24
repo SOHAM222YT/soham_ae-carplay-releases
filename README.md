@@ -303,7 +303,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 | CarPlay, map, music and radio | ✓ | ✓ | ✓ |
 | CarPlay Beam on your phone or tablet | 7-day trial | ✓ | ✓ |
 | Pop-out window on your PC | 7-day trial | ✓ | ✓ |
-| Map markers: 6 shapes in 7 colours | 7-day trial | ✓ | ✓ |
+| Custom map markers: 6 shapes in 7 colours | 7-day trial | ✓ | ✓ |
 | Trip cards to share | 7-day trial | ✓ | ✓ |
 | Supporter badge and Discord role | | ✓ | ✓ |
 | **Early access to beta versions** | | | ✓ |
