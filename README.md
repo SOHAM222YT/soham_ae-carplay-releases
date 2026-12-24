@@ -28,7 +28,19 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.29
+## What's new in 0.8.30
+
+* **A message from our devs** for Christmas. Open the app on 24 or 25 December
+* **Driver colours:** give each driver their own colour in **Settings › Profiles**
+* **Truck's screen** on the PC app's Home page: choose **CarPlay** or **Original** for the vehicle's own screen
+* **Should be fixed: a crash while the game loads** when two extra tools change the game's picture, for example NVIDIA Smooth Motion with a `dxgi.dll` in the game folder
+* **Fixed: the mirror stayed on screen** beside Game GPS when switched off, and the reverse camera opens with the mirror off, too
+* **Fixed: faint grey text** in the Light theme
+* **Better map:** streets stay visible through the 3D buildings, and buildings no longer vanish for a few seconds on Medium
+
+> **Updating?** Close the game and press **Setup › Reinstall** once. The game plugin changed.
+
+### New in 0.8.29
 
 * **Mirror size.** Make the mirror bigger or smaller in **Settings › Display**. The reverse camera follows it, and new drivers choose it in the first setup
 * **Ad blocker** for YouTube and the browser. It starts off: turn it on in the PC app under **Music & video**. An ad can still slip through
@@ -36,8 +48,6 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 * **Fixed: light strips** in the bar on the left while the map moves
 * **Fixed: CarPlay Beam** said "Too many wrong PINs" when the PC had been on for weeks
 * **For supporters:** a thank-you card and a short tour of what you unlocked
-
-> **Updating?** From 0.8.28 there is nothing to do. From an older version, close the game and press **Setup › Reinstall** once.
 
 ### New in 0.8.28
 
