@@ -18,7 +18,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
 <img src="https://img.shields.io/badge/DirectX-11%20%7C%2012%20beta-555?style=flat-square" alt="DirectX 11, DirectX 12 in beta">
 
-[What's new](#whats-new-in-0829) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0830) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
