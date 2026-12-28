@@ -18,7 +18,7 @@ Maps, music and video for trucks and coaches in Euro Truck Simulator 2. Free.
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=flat-square" alt="ETS2 1.62">
 <img src="https://img.shields.io/badge/DirectX-11%20%7C%2012%20beta-555?style=flat-square" alt="DirectX 11, DirectX 12 in beta">
 
-[What's new](#whats-new-in-0830) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
+[What's new](#whats-new-in-0831) · [Features](#features) · [Install](#install) · [Vehicles](#vehicles) · [Using it](#using-it) · [Membership](#membership) · [Privacy](#privacy) · [Help](#help)
 
 <img src="assets/readme/banner.jpg" width="900" alt="CarPlay for trucks and coaches: the navigation screen">
 
@@ -28,7 +28,20 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 **This app is all you need.** It installs everything by itself, including the mod. The mod is also on the Steam Workshop as [**CarPlay Live for Trucks & Coaches: Map, Music & Mirror Monitor**](https://steamcommunity.com/sharedfiles/filedetails/?id=3849468505), but subscribing is optional.
 
-## What's new in 0.8.30
+## What's new in 0.8.31
+
+* **The movable screen (beta):** put CarPlay anywhere in your cab. Press **F9**, look where you want it, press **Enter**. **F8** shows or hides it, and every truck remembers its own spot
+* **Better reversing in trucks:** guide lines that bend as you steer, a view from above, and parking sensors that beep faster the closer you get
+* **Right-hand drive:** the Mirror Monitor fits right-hand drive trucks, and the mirror follows the side you drive on
+* **CarPlay on both screens:** the truck's own screen can show CarPlay beside a CarPlay monitor, too
+* **A new app window** with a guided tour, and a **loop button for YouTube**
+* **Fixed: bends announced as turns,** late highway exits, and missing roads and junctions
+* **Fixed: the route comes back** after a wrong road, also when you moved the truck with the free camera
+* **Fixed: Game GPS** uses the whole screen again with the mirror off
+
+> **Updating?** Close the game and press **Install update** in **Setup** (or **Reinstall**). The game plugin and the mod changed.
+
+### New in 0.8.30
 
 * **A message from our devs** for Christmas. Open the app on 24 or 25 December
 * **Driver colours:** give each driver their own colour in **Settings › Profiles**
@@ -80,7 +93,7 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 ### New in 0.8.25
 
 * **Rear camera on the monitor:** reverse a MAN, Scania or Volvo coach and CarPlay shows its rear camera, then goes back to what you had open
-* **The game's right F2 mirror, if you want it:** switch on **Game's right mirror** on the app's Home page and restart the game
+* **The game's right F2 mirror, if you want it:** switch on **Show right F2 mirror** on the app's Home page and restart the game
 * **TV+:** the Turkish TV service is in the CarPlay App Store. You need your own TV+ account
 * **Hidden mirror fixes:** it should no longer show faintly through CarPlay
 * **Actros MP3, Renault Magnum and Premium** always use our map, because the game gives them no GPS screen
@@ -103,7 +116,9 @@ SOHAM_AE CarPlay puts a working CarPlay-style screen in your cab. It shows on th
 
 > **Updating?** Close the game and press **Setup › Reinstall** once. The reverse camera and the DirectX 12 support need the new plugin.
 
-**Coming soon:** ProMods map.
+**ProMods map (beta, ETS2):** put every ProMods file in your mod folder, then open **Setup › Map › ProMods** and press **Build**. The map is made on your PC in about 15 minutes. Turn ProMods on in the game as well, and build again after a ProMods update.
+
+**Coming soon:** American Truck Simulator, and maps from other map mods.
 
 ## Features
 
@@ -274,17 +289,18 @@ Find these in the Upgrade shop under **Interior > Accessories > Dashboard Sets**
 | Mirror Monitor, Large, Cover | Coaches | No |
 | CarPlay Style, Style Large, Style Cover | Coaches | No |
 
-Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG+ 2021 · Iveco S-Way · MAN TGX, TGX Euro 6, TGX 2020 · Mercedes Actros (MP3), Actros 2014 · Renault Magnum, Premium, T · Scania R, R 2009, S, S BEV, Streamline · Volvo FH 2012, FH 2021, FH 2024, FH16 Classic.
+Fits 23 trucks, left- and right-hand drive: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG+ 2021 · Iveco S-Way · MAN TGX, TGX Euro 6, TGX 2020 · Mercedes Actros (MP3), Actros 2014 · Renault Magnum, Premium, T · Scania R, R 2009, S, S BEV, Streamline · Volvo FH 2012, FH 2021, FH 2024, FH16 Classic.
 
 ## Using it
 
 * **Touch:** hold **Left Alt** and use your mouse. Click to tap, drag or use the wheel to scroll. Let go to look around again. You can change the key in Settings.
 * **Type:** tap a search box and use your keyboard. **Enter** searches, **Esc** takes you back to driving.
+* **Movable screen (beta):** press **F9**, look where you want it, press **Enter**. **F8** shows or hides it. It needs a truck with a screen of its own, without a CarPlay monitor fitted. Change the keys in **Settings › Controls**. With CarPlay on the truck's own screen too, pull the cursor down past the lower edge of the movable screen to reach it, and up again to go back.
 * **Music and video apps:** sign in once in the PC app under **Music & video**. Some services need a paid plan.
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
 * **Multiplayer:** open **Convoy** in the PC app. **Auto** shows TruckersMP and HaulMP players by itself. For friends, share a Convoy code or switch on **Auto-join nearby drivers**; they need the app too. TruckersMP and HaulMP players show up without the app. Players never show in single player.
-* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The game's right F2 mirror is hidden, so you don't see it twice. To bring it back, switch on **Game's right mirror** in the app and restart the game.
+* **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The game's right F2 mirror is hidden, so you don't see it twice. To bring it back, switch on **Show right F2 mirror** in the app and restart the game.
 
 ## Membership
 
@@ -303,7 +319,7 @@ Fits 23 left-hand drive trucks: DAF XD, XF 105, XF Euro 6, XF Electric, XF/XG/XG
 | CarPlay, map, music and radio | ✓ | ✓ | ✓ |
 | CarPlay Beam on your phone or tablet | 7-day trial | ✓ | ✓ |
 | Pop-out window on your PC | 7-day trial | ✓ | ✓ |
-| Custom map markers: 6 shapes in 7 colours | 7-day trial | ✓ | ✓ |
+| Map markers: 6 shapes in 7 colours | 7-day trial | ✓ | ✓ |
 | Trip cards to share | 7-day trial | ✓ | ✓ |
 | Supporter badge and Discord role | | ✓ | ✓ |
 | **Early access to beta versions** | | | ✓ |
