@@ -177,7 +177,7 @@ Wear and damage for every part of your truck and trailer. If you park by sound, 
 
 ### Players and traffic
 
-See players around you and busy roads on your route on **TruckersMP** and **HaulMP**. They don't need the app. It's on by default, and you can switch it off on the Convoy page. *(Sample drivers shown.)*
+See players around you and busy roads on your route on **TruckersMP**. They don't need the app. It's on by default, and you can switch it off on the Convoy page. HaulMP is not supported until further notice. *(Sample drivers shown.)*
 </td>
 <td width="50%" valign="top">
 <img src="assets/readme/mirror_screen.jpg" alt="CarPlay with the live right mirror">
@@ -209,7 +209,7 @@ Choose a theme, or leave it on Auto. Pick a wallpaper or use your own picture.
 
 <p align="center"><img src="assets/readme/reverse_camera.jpg" width="760" alt="Reverse camera in a truck, without a trailer and with one"></p>
 
-Put it in reverse and the camera opens by itself. With a trailer, it looks out from the back of the trailer. In trucks it needs DirectX 11, and it doesn't work in TruckersMP.
+Put it in reverse and the camera opens by itself. In trucks, guide lines bend as you steer, a view from above shows what's around you, and the parking sensors beep faster the closer you get. With a trailer, it looks out from the back of the trailer. In trucks it works in DirectX 11, and in DirectX 12 (beta). It doesn't work in TruckersMP.
 
 ### Speaks 12 languages
 
@@ -299,7 +299,7 @@ Fits 23 trucks, left- and right-hand drive: DAF XD, XF 105, XF Euro 6, XF Electr
 * **Music and video apps:** sign in once in the PC app under **Music & video**. Some services need a paid plan.
 * **Your own songs:** put them in `Documents\Euro Truck Simulator 2\music` or your Windows Music folder.
 * **Home screen:** hold a card to change it.
-* **Multiplayer:** open **Convoy** in the PC app. **Auto** shows TruckersMP and HaulMP players by itself. For friends, share a Convoy code or switch on **Auto-join nearby drivers**; they need the app too. TruckersMP and HaulMP players show up without the app. Players never show in single player.
+* **Multiplayer:** open **Convoy** in the PC app. **Auto** shows TruckersMP players by itself. For friends, share a Convoy code or switch on **Auto-join nearby drivers**; they need the app too. TruckersMP players show up without the app. Players never show in single player. HaulMP is not supported until further notice.
 * **Mirror black, or "1x2 FAR"?** Turn the **F2** mirrors on. The game's right F2 mirror is hidden, so you don't see it twice. To bring it back, switch on **Show right F2 mirror** in the app and restart the game.
 
 ## Membership
@@ -350,7 +350,7 @@ Enjoying it? [Rate the mod on Steam](https://steamcommunity.com/sharedfiles/file
 
 ## Credits
 
-Made by **SOHAM_AE MODS**, with special thanks to **Harsh** and **S20 Sarr**, our testers, and the **7,000+ drivers** on the Steam Workshop.
+Made by **SOHAM_AE MODS**, with special thanks to **Harsh** and **S20 Sarr**, our testers, and the **12,500+ drivers** on the Steam Workshop.
 
 This repository only holds the downloads. Please share this page instead of re-uploading the files.
 
